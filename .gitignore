@@ -1,0 +1,48 @@
+```
+# Dependencies
+vendor/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# PHP specific
+*.php~
+*.swp
+
+# Cache and build artifacts
+cache/
+tmp/
+storage/
+bootstrap/cache/
+public/storage
+
+# Database
+*.sql.bak
+*.db.bak
+
+# Coverage reports
+coverage/
+*.cover
+
+# Distribution / packaging
+dist/
+build/
+*.phar
+
+# Composer
+composer.lock
+```
